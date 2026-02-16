@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Post a Job - Job Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">JobPortal</div>
+        <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="jobs.html">Jobs</a></li>
+    <li><a href="post-job.html">Post a Job</a></li>
+    <li><a href="login.html">Login</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+</ul>
+
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    </nav>
+
+    <h2 style="padding:20px;">Post a New Job</h2>
+
+    <form onsubmit="return validateJobForm(event)">
+        <label>Job Title:</label><br>
+        <input type="text" id="jobTitle"><br><br>
+
+        <label>Location:</label><br>
+        <input type="text" id="jobLocation"><br><br>
+
+        <label>Job Type:</label><br>
+        <select id="jobType">
+            <option value="">Select Type</option>
+            <option value="Full-time">Full-time</option>
+            <option value="Internship">Internship</option>
+        </select><br><br>
+        <!-- <label>Description:</label><br>
+        <textarea id="jobDescription" rows="4"></textarea><br><br> -->
+
+        <button type="submit">Post Job</button>
+
+    </form>
+
+    <script src="./script.js"></script>
+
+
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Jobs - Job Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+    <div class="logo">JobPortal</div>
+
+    <ul class="nav-links" id="navLinks">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="jobs.html">Jobs</a></li>
+    <li><a href="post-job.html">Post a Job</a></li>
+    <li><a href="login.html">Login</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+</ul>
+
+
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+</nav>
+    <h2>Available Jobs</h2>
+
+    <!-- Filters -->
+    <div style="margin:20px;">
+        <select id="locationFilter" onchange="filterJobs()">
+            <option value="all">All Locations</option>
+            <option value="Chennai">Chennai</option>
+            <option value="Bangalore">Bangalore</option>
+        </select>
+
+        <select id="typeFilter" onchange="filterJobs()">
+            <option value="all">All Types</option>
+            <option value="Full-time">Full-time</option>
+            <option value="Internship">Internship</option>
+        </select>
+    </div>
+
+    <!-- Job Cards -->
+    <!-- Job Cards Container -->
+<div class="jobs-container">
+
+    <div class="job-card" data-location="Chennai" data-type="Full-time">
+    <h3>Frontend Developer</h3>
+    <p>Location: Chennai</p>
+    <p>Type: Full-time</p>
+    <button onclick="openApplication('Frontend Developer')">Apply</button>
+
+</div>
+
+
+    <div class="job-card" data-location="Bangalore" data-type="Internship">
+        <h3>Data Analyst Intern</h3>
+        <p>Location: Bangalore</p>
+        <p>Type: Internship</p>
+        <button onclick="openApplication('Data Analyst Intern')">Apply</button>
+
+    </div>
+
+    <div class="job-card" data-location="Chennai" data-type="Internship">
+        <h3>UI/UX Intern</h3>
+        <p>Location: Chennai</p>
+        <p>Type: Internship</p>
+        <button onclick="openApplication('UI/UX Intern')">Apply</button>
+
+    </div>
+</div> <!-- End jobs-container -->
+
+<div id="applicationForm" style="display:none; padding:20px; background:#f2f2f2; margin:20px;">
+    <h3>Apply for <span id="jobTitleDisplay"></span></h3>
+
+    <input type="text" id="applicantName" placeholder="Full Name"><br><br>
+    <input type="email" id="applicantEmail" placeholder="Email"><br><br>
+    <input type="tel" id="applicantPhone" placeholder="Phone Number"><br><br>
+
+    <label>Upload Resume (PDF):</label><br>
+    <input type="file" id="resumeFile" accept=".pdf"><br><br>
+
+    <label>Upload Photo:</label><br>
+    <input type="file" id="photoFile" accept="image/*"><br><br>
+
+    <button onclick="submitApplication()">Submit Application</button>
+</div>
+
+<script src="./script.js"></script>
+
+</body>
+</html>

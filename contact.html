@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact - Job Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">JobPortal</div>
+    <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="jobs.html">Jobs</a></li>
+        <li><a href="post-job.html">Post a Job</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+</nav>
+
+<section class="contact-section">
+    <h1>Contact Us</h1>
+    <p>Have questions or need assistance? We’re here to help.</p>
+
+    <div class="contact-container">
+        <div class="contact-info">
+            <h3>Get in Touch</h3>
+            <p><strong>Email:</strong> support@jobportal.com</p>
+            <p><strong>Phone:</strong> +91 98940 54124</p>
+            <p><strong>Location:</strong> Chennai, India</p>
+        </div>
+
+        <div class="contact-form">
+            <input type="text" placeholder="Your Name"><br><br>
+            <input type="email" placeholder="Your Email"><br><br>
+            <textarea placeholder="Your Message" rows="5"></textarea><br><br>
+            <button onclick="sendMessage()">Send Message</button>
+
+        </div>
+    </div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
